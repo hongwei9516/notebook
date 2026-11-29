@@ -1,6 +1,7 @@
 # Nvim Lsp 配置
 
 ## option
+
 ```lua
 local function gh(repo)
     return 'https://github.com/' .. repo
@@ -26,6 +27,7 @@ vim.lsp.enable({ 'lua_ls' })
 ```
 
 ## keymaps
+
 ```lua
 vim.api.nvim_create_autocmd('LspAttach', {
     callback = function(ev)
